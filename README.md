@@ -103,6 +103,6 @@ https://github.com/lauv108
 
 ---
 
-# 📜 Licencia
+# Licencia
 
 Este proyecto se distribuye con fines educativos como parte del programa **Oracle Next Education + Alura Latam**.
